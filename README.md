@@ -87,7 +87,7 @@ code .
 
 ## Build & Run
 
-### Option A — Maven command line
+Maven command line
 
 ```bash
 # Clean build
@@ -99,17 +99,6 @@ mvn spring-boot:run
 # Run with debug port 5005
 mvn spring-boot:run -Dspring-boot.run.jvmArguments="-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005"
 ```
-
-### Option B — VS Code Spring Boot Dashboard
-
-1. Open the **Spring Boot Dashboard** panel (left sidebar).
-2. Click the ▶ button next to `ridematch`.
-
-### Option C — VS Code Run & Debug
-
-Press `F5` → select **"RideMatch - Run (dev)"**.
-
----
 
 ## Run Tests
 

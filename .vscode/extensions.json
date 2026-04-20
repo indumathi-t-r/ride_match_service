@@ -1,0 +1,18 @@
+{
+  "recommendations": [
+    "vscjava.vscode-java-pack",
+    "vscjava.vscode-spring-boot-dashboard",
+    "vmware.vscode-spring-boot",
+    "vscjava.vscode-maven",
+    "vscjava.vscode-java-test",
+    "redhat.java",
+    "redhat.vscode-xml",
+    "redhat.vscode-yaml",
+    "humao.rest-client",
+    "rangav.vscode-thunder-client",
+    "esbenp.prettier-vscode",
+    "formulahendry.code-runner",
+    "mhutchie.git-graph",
+    "eamodio.gitlens"
+  ]
+}

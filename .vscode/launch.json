@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "RideMatch - Run (dev)",
+      "request": "launch",
+      "mainClass": "com.example.ridematch.RideMatchApplication",
+      "projectName": "ridematch",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env",
+      "env": {
+        "SPRING_PROFILES_ACTIVE": "dev"
+      },
+      "vmArgs": "-Xms256m -Xmx512m"
+    },
+    {
+      "type": "java",
+      "name": "RideMatch - Debug",
+      "request": "launch",
+      "mainClass": "com.example.ridematch.RideMatchApplication",
+      "projectName": "ridematch",
+      "args": "",
+      "env": {
+        "SPRING_PROFILES_ACTIVE": "dev"
+      },
+      "vmArgs": "-Xms256m -Xmx512m -Dlogging.level.com.example.ridematch=DEBUG"
+    },
+    {
+      "type": "java",
+      "name": "RideMatch - Attach Debugger",
+      "request": "attach",
+      "hostName": "localhost",
+      "port": 5005
+    }
+  ]
+}
